@@ -5,7 +5,6 @@ import Util.HibernateUtil;
 import org.hibernate.Session;
 import jakarta.persistence.*;
 import org.hibernate.Transaction;
-import java.math.BigDecimal;
 
 public class BankUsluga {
 
